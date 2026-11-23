@@ -283,8 +283,8 @@ def xray_out(link, tag):
     else:
         ss['security'] = 'tls'
         ts = {'serverName': sni or host}
-        if str(d.get('allowinsecure', d.get('insecure', ''))).lower() in ('1', 'true'):
-            ts['allowInsecure'] = True
+        # Xray 26.x removed `allowInsecure`; emitting it makes the whole
+        # generated config fail to load and skips *all* xhttp links.
         if d.get('fp'):
             ts['fingerprint'] = d['fp']
         ss['tlsSettings'] = ts

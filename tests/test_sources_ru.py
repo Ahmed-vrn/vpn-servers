@@ -169,6 +169,14 @@ class PipelineHelperTests(unittest.TestCase):
         b = "vless://u@9.9.9.9:443?sni=vk.com#A"
         self.assertEqual(len(run.uniq([a, b])), 2)
 
+    def test_xray_config_uses_no_removed_allowinsecure(self):
+        import retest
+        link = ("vless://u@1.2.3.4:443?type=xhttp&security=tls&"
+                "sni=vk.com&allowInsecure=1#X")
+        ob = retest.xray_out(link, 'o0')
+        self.assertIsNotNone(ob)
+        self.assertNotIn('allowInsecure', ob['streamSettings']['tlsSettings'])
+
 
 if __name__ == "__main__":
     unittest.main()
