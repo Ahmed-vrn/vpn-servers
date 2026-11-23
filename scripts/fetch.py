@@ -189,7 +189,11 @@ def _ru_sources(deep=False):
 def source_urls(source_url):
     """Fetch the source list and return the subscription URLs to download."""
     print(f'  مصدر القائمة: {source_url}', flush=True)
-    text = http_text(source_url)
+    try:
+        text = http_text(source_url)
+    except Exception as e:  # noqa: BLE001 - DNS/network outage must not abort the run
+        print(f'  ! تعذّر جلب قائمة المصادر ({type(e).__name__}) — استخدام السجل المخبّأ', flush=True)
+        text = ''
     urls = []
 
     # Add URLs from the source file
