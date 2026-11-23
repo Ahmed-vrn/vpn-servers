@@ -11,18 +11,21 @@ It is **app-agnostic**: the output is a universal subscription/links file you ca
 
 ---
 
-## 1. MANDATORY: Ask for the Source Every Time
+## 1. Source Handling — Fully Automatic by Default
 
-Before running anything in an interactive session, **ask the user for the subscription list / servers**.
-- Never reuse a URL from a previous conversation.
-- Never silently run with the built-in default without asking first.
-- Accept any of:
-  - One or more **subscription URLs** (or a URL to a sources list),
-  - A **local file** containing subscriptions or share-links,
-  - **Pasted share-links** (`vless://…`, `vmess://…`, `ss://…`, `trojan://…`, `hy2://…`, `tuic://…`, `wg://…`).
+The pipeline **never blocks waiting for input**. If the user supplies nothing, it
+automatically uses the daily `sources.txt` plus live GitHub/Internet discovery
+(`--refresh-sources`), hunts fresh sources, extracts the links, tests them and
+writes the result. No question is asked and no manual step is required.
 
-Only if the user says *"no source / use the default / ابحث تلقائياً"*, fall back to the daily `sources.txt` + live Russia discovery. Keep the question short, e.g.:
-> «أرسل رابط الاشتراك (أو قائمة الاشتراكات)، أو الصق روابط السيرفرات، أو مسار ملف (أو قل: استخدم الافتراضي مع البحث التلقائي).»
+If the user *does* provide a source, accept any of:
+- One or more **subscription URLs** (or a URL to a sources list),
+- A **local file** containing subscriptions or share-links,
+- **Pasted share-links** (`vless://…`, `vmess://…`, `ss://…`, `trojan://…`, `hy2://…`, `tuic://…`, `wg://…`).
+
+Pass it via `--source URL_OR_FILE` or `--links-file FILE`. Otherwise just run
+`python3 scripts/run.py --single --refresh-sources --extra-sources` and everything
+else is automatic.
 
 ---
 

@@ -240,37 +240,13 @@ def main():
         a.links_file = os.path.expanduser(a.links_file)
         a.skip_fetch = True
     
-    # Ask for source URL if not provided — but never block an unattended run
-    # (systemd/cron): fall back to the default source list instead of prompting.
-    if not a.source and not a.links_file and not sys.stdin.isatty():
-        a.source = common.SOURCE_URL
-        print(f'لا إدخال تفاعلي: استخدام المصدر الافتراضي {a.source}', flush=True)
+    # Fully automatic by default: if the caller supplies no source, use the
+    # daily sources.txt plus live GitHub/Internet discovery without prompting.
+    # An explicit --source / --links-file still takes precedence.
     if not a.source and not a.links_file:
-        print('VPN Working List - اختر مصدر الاشتراكات', flush=True)
-        print('1. الافتراضي (sources.txt)', flush=True)
-        print('2. رابط مخصص', flush=True)
-        print('3. ملف محلي', flush=True)
-        choice = input('اختر (1/2/3): ').strip()
-        
-        if choice == '1':
-            a.source = common.SOURCE_URL
-            print(f'استخدم المصدر الافتراضي: {a.source}', flush=True)
-            print(f'  - يحتوي على {len(common.DEFAULT_SOURCES)} مصدراً مختلفاً', flush=True)
-        elif choice == '2':
-            a.source = input('أدخل رابط الاشتراكات: ').strip()
-            if not a.source:
-                print('خطأ: يجب تحديد رابط', file=sys.stderr)
-                sys.exit(1)
-        elif choice == '3':
-            local_file = input('أدخل مسار الملف المحلي: ').strip()
-            if not local_file or not os.path.exists(local_file):
-                print('خطأ: الملف غير موجود', file=sys.stderr)
-                sys.exit(1)
-            a.links_file = os.path.expanduser(local_file)
-            a.skip_fetch = True
-        else:
-            print('خيار غير صالح', file=sys.stderr)
-            sys.exit(1)
+        a.source = common.SOURCE_URL
+        print(f'وضع تلقائي: استخدام المصدر الافتراضي {a.source}', flush=True)
+        print(f'  - يحتوي على {len(common.DEFAULT_SOURCES)} مصدراً مختلفاً', flush=True)
 
     # "Always delete the old results": one-file mode wipes the previous Desktop
     # outputs (and the target file) before doing any work.
