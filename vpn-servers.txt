@@ -1,17 +1,13 @@
 # Working VPN Servers
-# Total servers: 36
+# Total servers: 31
 # Source: VPN Working List skill
 
 hysteria2://162be7b9-eb38-4f74-b836-96afc49ae452@194.93.61.148:443?sni=nether.cxhub.su#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5BBL%5D
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Minoh%20%28Saitoaokita%29%20%7C%20%5BBL%5D
 ss://YWVzLTEyOC1nY206WU55TUJ2YzYwT0h4YXM1cmtZS25SZEZka1hNYiswdTY@66.23.204.190:12085#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Chicago%20%7C%20%5BBL%5D
-vless://00799b08-1090-4ed3-bec0-0fa26816a703@72.56.69.70:443?encryption=none&fp=firefox&path=/api/v2/stream&security=tls&sni=plaksa.bootless.ru&type=xhttp#🇵🇱
-vless://2098ca45-e61c-001b-ad7d-8badb6b154f4@84.32.108.50:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&security=reality&sid=1c5869a95671bcb0&sni=nl-ams1.connect.accessboy.com&type=tcp#🇵🇹
+vless://1acec266-04ee-4769-b96b-402358531dcb@104.17.70.206:8443?encryption=none&fp=firefox&host=highspeed.sahanwickramasinghe.com&security=tls&sni=highspeed.sahanwickramasinghe.com&type=ws#🇸🇬
+vless://1acec266-04ee-4769-b96b-402358531dcb@172.66.40.229:8443?encryption=none&fp=firefox&host=highspeed.sahanwickramasinghe.com&security=tls&sni=highspeed.sahanwickramasinghe.com&type=ws#🇸🇬
 vless://293733e5-a8ac-4132-ba79-7dcbd0d642b7@66.81.247.6:2096?encryption=none&fp=firefox&host=rAyaN19-Nb4nzBlz-v2.raYAn-19.workERs.deV&path=/?ed=2560&security=tls&sni=rAyaN19-Nb4nzBlz-v2.raYAn-19.workERs.deV&type=ws#🇺🇿
-vless://2ccb06b6-9eac-44eb-ade7-c1e5afb8e7df@153.56.231.174:443?encryption=none&fp=firefox&host=153.56.231.174&path=/abaa3e5039a8&pbk=yDvxKBE3JdXsnptGoLiUwQAnf_xw1DVWD9NcyphwRn4&security=reality&sid=b81a22dc3a846efd&sni=78ec29x.fi16.h1clayd.click&type=xhttp#🇫🇮
-vless://32a6cf95-6f66-464f-8d60-c5d2e1306239@193.233.248.231:443?encryption=none&fp=firefox&host=es-x.nodes.knoxsolution.fun&pbk=QEfkFeBoTGxbciJ7Z_eISWoMbbS0bOHnm0_BIPU_4WU&security=reality&sni=es-x.nodes.knoxsolution.fun&type=xhttp#🇪🇸
 vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?encryption=none&fp=firefox&host=farsnewsir.pages.dev&security=tls&sni=farsnewsir.pages.dev&type=ws#🇸🇪
-vless://6247b9f1-ca26-45fa-bdf4-00533e5c2632@176.126.122.236:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&security=reality&sni=www.worldoftanks.eu&type=tcp#🇺🇸
 vless://a132f71a-b916-47e6-a80d-4c20fb645491@31.59.190.14:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=31.59.190.14&type=tcp#🇩🇪
 vless://a299e0aa-1613-476b-b488-8ee8337d9ae1@154.197.64.252:443?encryption=none&fp=firefox&host=worker3.voxili9688.workers.dev&path=/HGCmKaXbRNqpZqMv&security=tls&sni=worker3.voxili9688.workers.dev&type=ws#🇩🇪
 vless://a299e0aa-1613-476b-b488-8ee8337d9ae1@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.voxili9688.workers.dev&path=/HGCmKaXbRNqpZqMv&security=tls&sni=worker3.voxili9688.workers.dev&type=ws#🇩🇪
@@ -22,11 +18,11 @@ vless://b3ab1262-e2ef-46ef-927b-f35c4cce15a4@189.74.115.8:443?encryption=none&fl
 vless://b3ab1262-e2ef-46ef-927b-f35c4cce15a4@189.74.116.7:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediatropa.cc&type=tcp#🇵🇱
 vless://b3ab1262-e2ef-46ef-927b-f35c4cce15a4@189.74.117.23:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.videodolina.cc&type=tcp#🇫🇷
 vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@77.83.246.186:8443?encryption=none&fp=firefox&host=www.wp.pl&path=/api/v6/media/cd1303c9/&pbk=YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0&security=reality&sid=764410aa&sni=www.wp.pl&type=xhttp#🇵🇱
+vless://c762af05-2e92-4133-bc30-8cf45dd40a28@188.114.99.137:80?type=ws&host=suh.cryptofront.uk&packetEncoding=none#🇺🇸
 vless://c9c219dc-50da-4135-8e5b-67020291f0ec@185.103.100.132:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA&security=reality&sid=6ba85179e30d4fc2&sni=bqfddlp8o.world-cdn.click&type=tcp#🇺🇸
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.231.73:443?encryption=none&fp=firefox&host=153.56.231.73&path=/0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp#🇳🇱
-vless://da9fa513-d8a6-48a0-b266-d31062375070@87.120.106.95:443?encryption=none&fp=firefox&host=samoanews.com&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&security=reality&sni=samoanews.com&type=xhttp#🇹🇷
 vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@104.224.47.30:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=steam-videos.cc&type=tcp#🇺🇸
-vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@153.52.84.107:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=steam-videos.cc&type=tcp#🇫🇷
+vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@153.52.68.223:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=steam-videos.cc&type=tcp#🇩🇪
 vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@163.245.42.167:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=steam-videos.cc&type=tcp#🇳🇱
 vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@163.245.42.82:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=steam-videos.cc&type=tcp#🇳🇱
 vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@48.103.122.206:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=steam-videos.cc&type=tcp#🇩🇪
@@ -36,5 +32,4 @@ vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@48.103.122.35:443?encryption=none&f
 vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@48.103.122.68:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=steam-videos.cc&type=tcp#🇩🇪
 vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@9.247.23.101:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=steam-videos.cc&type=tcp#🇳🇱
 vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@9.247.23.210:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=steam-videos.cc&type=tcp#🇳🇱
-vless://ea759639-a58c-4c46-8e0b-4cc834bf6658@ru-tmw.funky-monkey.app:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=steam-videos.cc&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vless://fad6c240-14d0-47ce-9264-21c5f18689c1@108.130.27.29:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts&security=reality&sni=www.amazon.com&type=tcp#🇩🇪
